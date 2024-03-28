@@ -12,3 +12,18 @@ In questo esempio:
 * **`Get-Children`**  elenca tutti i file nella directory corrente  
 * **`Where-Object`**  filtra solo i file con estensione ".txt"
 * **`ForEach-Object`** elabora ogni file restituendo il percorso completo di ciascun file
+
+## Concetti avanzati
+La pipeline può essere utilizzata in modo avanzato con l'operatore `$_`  
+Questo simbolo rappresenta l'elemento corrente in elaborazione nella pipeline. Viene spesso utilizzato con cmdlet come ForEach-Object per manipolare singolarmente gli elementi in transito nella pipeline
+
+### Esempio
+
+```ps1
+Get-Service | Where-Object { $_.Status -eq "Running" } | Stop-Service
+```
+
+In questo esempio:
+* **`Get-Service`** estituisce tutti i servizi  
+* **`Where-Object`**  filtra solo i servizi in esecuzione
+* **`ForEach-Object`** arresta i servizi filtrati
