@@ -1,4 +1,4 @@
-# Comandi PowerShell Importanti
+# Alcuni comandi PowerShell
 
 ## Gestione dei File e delle Cartelle
 
