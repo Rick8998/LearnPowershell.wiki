@@ -29,6 +29,40 @@ multi-linea
 #>
 ```
 
+## Operatori logici e di confronto
+###Operatori di confronto
+Gli operatori di confronto vengono utilizzati per confrontare due valori e restituiscono un valore booleano (vero o falso) in base al risultato del confronto  
+
+`-eq` Verifica se due valori sono uguali  
+`-ne` Verifica se due valori non sono uguali  
+`-gt` Verifica se un valore è maggiore di un altro  
+`-lt` Verifica se un valore è minore di un altro  
+`-ge` Verifica se un valore è maggiore o uguale a un altro  
+`-le` Verifica se un valore è minore o uguale a un altro  
+
+### Operatori logici
+`-and` Restituisce vero se entrambe le condizioni sono vere  
+`-or` Restituisce vero se almeno una delle condizioni è vera  
+`-not` Inverte il risultato di una condizione booleana
+
+### Esempio
+```ps1
+# Verifica se $numero è maggiore di 5 e minore di 10
+if ($numero -gt 5 -and $numero -lt 10) {
+    Write-Output "Il numero è compreso tra 5 e 10"
+}
+
+# Verifica se $valore è uguale a "A" o "B"
+if ($valore -eq "A" -or $valore -eq "B") {
+    Write-Output "Il valore è A o B"
+}
+
+# Verifica se $condizione è falsa
+if (-not $condizione) {
+    Write-Output "La condizione è falsa"
+}
+```  
+
 ## Cicli e condizioni
 ### for
 ```ps1
