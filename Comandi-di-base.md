@@ -19,9 +19,6 @@ Interrompe un processo in esecuzione sul sistema
 `New-Item`  
 Crea un nuovo oggetto, come un file o una cartella
 
-`Remove-Item`  
-Elimina un oggetto, come un file o una cartella
-
 `Copy-Item`  
 Copia un oggetto, come un file o una cartella, in una nuova posizione
 
