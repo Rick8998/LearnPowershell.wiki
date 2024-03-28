@@ -1,8 +1,8 @@
-**_Get-Command_**  
+`Get-Command`  
 Il cmdlet Get-Command restituisce un elenco di tutti i comandi disponibili in PowerShell
 
-**_Get-Help_**  
+`Get-Help`  
 Il cmdlet Get-Help fornisce aiuto su un comando specifico
 
-**_Get-Process_**  
+`Get-Process`  
 Il cmdlet Get-Process restituisce l'elenco dei processi in esecuzione sul sistema
