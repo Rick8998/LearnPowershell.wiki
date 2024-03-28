@@ -31,7 +31,7 @@ multi-linea
 ```
 
 ## Operatori logici e di confronto
-###Operatori di confronto
+### Operatori di confronto
 Gli operatori di confronto vengono utilizzati per confrontare due valori e restituiscono un valore booleano (vero o falso) in base al risultato del confronto  
 
 `-eq` Verifica se due valori sono uguali  
